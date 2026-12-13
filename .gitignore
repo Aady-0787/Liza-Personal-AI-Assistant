@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Personal data
+notes.txt
+
+# Environment variables and secrets
+.env
+
+# VS Code
+.vscode/
